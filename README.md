@@ -1,4 +1,4 @@
-# Singtel (singtel)
+# Singtel
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,142 +64,96 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Singtel (Singapore Telecommunications Limited) is Singapore's largest mobile network operator and the anchor communications group of Southeast Asia, with a regional footprint that includes Optus in Australia and associate stakes in Airtel, AIS, Globe and Telkomsel. In the network-API value chain Singtel sits on the supply side: it owns the mobile network signals — SIM, line, device, location, call state — that the CAMARA specifications turn into callable APIs, and it packages them for Singapore as SingVerify, a five-API anti-fraud and identity suite built on the GSMA Open Gateway framework. It also operates Paragon, its own 5G/edge/network orchestration platform, which powers the Bridge Alliance API Exchange (BAEx), and it is one of the twelve carrier equity partners in Aduna, the Ericsson-led joint venture that aggregates operator network APIs into a single global commercial channel.
+Singtel (Singapore Telecommunications Limited) is Singapore's largest mobile network operator and the anchor communications group of Southeast Asia, with a regional footprint that includes Optus in Australia and associate stakes in Airtel, AIS, Globe and Telkomsel. In the network-API value chain Singtel sits on the supply side: it owns the mobile network signals — SIM, line, device, location, call state — that the CAMARA specifications turn into callable APIs, and it packages them for Singapore as SingVerify, a five-API anti-fraud and identity suite built on the GSMA Open Gateway framework. It also operates Paragon, its own 5G/edge/network orchestration platform, which powers the Bridge Alliance API Exchange (BAEx) federating network APIs across Bridge Alliance member operators, and it is one of the twelve carrier equity partners in Aduna, the Ericsson-led joint venture that aggregates operator network APIs into a single global commercial channel. Its API posture, however, is partner-gated and sales-led: as of July 2026 there is no first-party developer portal (developer., developers., docs. and opengateway. subdomains do not resolve), no published OpenAPI, no sandbox, no SDKs and no self-serve signup. Every SingVerify and CPaaS API page on singtel.com terminates in an enterprise enquiry form, and the BAEx portal is an explicit login wall for approved partners. Developers reach Singtel's network capabilities through aggregators — Aduna and its platform partners (Vonage, Sinch, Infobip, Google Cloud), the Bridge Alliance exchange, or identity vendors such as IPification — rather than directly from Singtel. Two surfaces do exist and are captured here: www.singtel.com publishes a first-party llms.txt family (root plus consumer, support and corporate companion files, last updated 2026-06-30) that indexes its marketing and support estate for AI systems while naming none of its APIs, and Singtel runs a footer-linked vulnerability disclosure programme at vdp.singtel.com and on HackerOne. api.singtel.com is a live Apigee gateway behind Imperva that answers every unrouted path with an Apigee fault envelope — a real gateway with nothing publicly bound to it.
 
-Its API posture, however, is partner-gated and sales-led. As of July 2026 there is no first-party developer portal, no published OpenAPI, no sandbox, no SDKs and no self-serve signup. Developers reach Singtel's network capabilities through aggregators rather than directly from Singtel.
+**Areas:** Telecommunications · Singapore · Mobile Network Operator · Network APIs · CAMARA · Open Gateway · SIM Swap · Identity Verification · Fraud Prevention · CPaaS · Messaging · Voice
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/singtel/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/singtel/refs/heads/main/apis.yml)
+## Singtel on APIs.io
 
-## Tags
+Everything profiled for Singtel is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/singtel/](https://apis.io/providers/singtel/)** — or go straight to one of the APIs or properties below.
 
-- Telecommunications
-- Singapore
-- Mobile Network Operator
-- Network APIs
-- CAMARA
-- Open Gateway
-- SIM Swap
-- Identity Verification
-- Anti-Fraud
-- CPaaS
-- Messaging
-- Voice
-- IoT
-- 5G
-- Edge Computing
-- Aduna
-- Partner Gated
+### APIs (7)
 
-## Timestamps
+- [SingVerify Number Verify API](https://apis.io/apis/singtel/singverify-number-verify-api/) — Network-based verification that the mobile number a user declares is the number of the SIM the request is actually coming from, used to replace or reinforce…
+- [SingVerify SIM Swap API](https://apis.io/apis/singtel/singverify-sim-swap-api/) — Real-time signal indicating whether the SIM bound to a mobile number has been changed recently, so that a relying party can block account-takeover attempts…
+- [SingVerify Device Location API](https://apis.io/apis/singtel/singverify-device-location-api/) — Verifies whether a mobile device is within an expected area or country at the time of a login or transaction, using network-derived location rather than…
+- [SingVerify Device Roaming API](https://apis.io/apis/singtel/singverify-device-roaming-api/) — Reports whether a subscriber's device is currently roaming outside Singapore, used as a risk signal in fraud and authentication decisions. Maps to the…
+- [SingVerify Scam Sniffer API](https://apis.io/apis/singtel/singverify-scam-sniffer-api/) — Detects whether a user is on an active voice call at the moment they attempt a high-value transaction, a signal used to interdict authorised-push-payment…
+- [Singtel CPaaS SMS API](https://apis.io/apis/singtel/singtel-cpaas-sms-api/) — Application-to-person SMS sending and receiving for business applications, sold as part of the Singtel CPaaS portfolio. The public page describes the…
+- [Singtel CPaaS Voice API](https://apis.io/apis/singtel/singtel-cpaas-voice-api/) — Programmable voice / VoIP calling embedded into business applications, sold as part of the Singtel CPaaS portfolio. As with the SMS API, the public page is…
 
-- **Created:** 2026-07-25
-- **Modified:** 2026-07-25
+### Published properties
 
-## Developer surface
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-There is none. Every developer-portal hostname probed on 2026-07-25 failed to resolve:
+#### Security (2)
 
-| Probe | Result |
-| --- | --- |
-| `developer.singtel.com` | NXDOMAIN |
-| `developers.singtel.com` | NXDOMAIN |
-| `docs.singtel.com` | NXDOMAIN |
-| `opengateway.singtel.com` | NXDOMAIN |
-| `developers.opengateway.singtel.com` | NXDOMAIN |
-| `paragon.singtel.com` | NXDOMAIN |
-| `api.singtel.com/` | 404 (resolves behind Imperva WAF) |
-| `www.singtel.com/developer` | 404 |
-| `www.singtel.com/developers` | 404 |
-| `www.singtel.com/opengateway` | 404 |
-| `www.singtel.com/business/api` | 404 |
-| `baex.bridgealliance.com/` | 200 — login wall, "private site reserved for approved BAEx partners" |
+Authentication, trust centre, and vulnerability disclosure.
 
-The `www.singtel.com` business sitemap contains no documentation path of any kind. Every API page terminates in an enterprise enquiry form. No OpenAPI or Swagger document was found (`/openapi.json`, `/swagger.json`, `/api-docs` all 404), there is no `singtel` GitHub organization, no public Postman workspace, no first-party SDKs, no webhook catalogue and no published authentication scheme.
+- [Singtel Domain Security](https://apis.io/security/singtel/singtel-domain-security/)
+- [Singtel Vulnerability Disclosure](https://apis.io/security/singtel/singtel-vulnerability-disclosure/)
 
-## CAMARA posture
+## Where to find this API
 
-Genuine CAMARA participant on the supply side, with nothing callable from Singtel itself. SingVerify is a real, commercially sold implementation — not a press release — and a Singtel engineer has signed the CAMARA contributor licence agreement and filed a substantive security issue against the Number Verification auth flow. But a developer cannot obtain a spec, an endpoint or a sandbox from Singtel.
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-CAMARA APIs with real evidence:
+- [Website](https://www.singtel.com/)
+- [Documentation](https://www.singtel.com/business/products-services/mobility/singverify)
+- [Support](https://www.singtel.com/business/support)
+- [Blog](https://www.singtel.com/about-us/media-centre/news-releases)
+- [Security](https://vdp.singtel.com/)
+- [Terms of service](https://www.singtel.com/business/products-services/mobility/terms/singverify-tnc)
+- [Privacy policy](https://www.singtel.com/data-protection)
 
-- **Number Verification** — SingVerify Number Verify API (federated with M1 for national coverage)
-- **SIM Swap** — SingVerify SIM Swap API
-- **Device Location / Location Verification** — SingVerify Device Location API
-- **Device Roaming Status / Device Status** — SingVerify Device Roaming API
-- **Anti-fraud / Scam Signal** — SingVerify Scam Sniffer API (Singtel-branded)
+## API Evangelist rating
 
-Not found: Quality on Demand, Carrier Billing, KYC Match, Device Swap, Population Density.
+**Kin Score 18.6** — emerging · rubric 0.24.0 · scored 2026-10-17
 
-**GSMA Open Gateway:** signatory to the MoU; SingVerify is described as built on the Open Gateway framework. No branded Open Gateway developer portal exists.
+| Facet | Score |
+|---|---|
+| Discoverability | 69.6 |
+| Contract quality | 0.0 |
+| Contract governance | 18.2 |
+| Operational transparency | 10.5 |
+| Developer ergonomics | 16.7 |
+| Access clarity | 21.1 |
 
-**Aduna:** Singtel is one of twelve CSP equity partners in the Ericsson joint venture (transaction completed July 2025).
+**Agent readiness 0.0** — human-only
 
-**TM Forum:** no Open API conformance certificate found published for Singtel.
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
 
-**Auth:** undocumented. CAMARA specifies OIDC and CIBA; no CIBA endpoint, no OIDC discovery document and no scopes are exposed on any Singtel host.
+**Regulatory alignment 23.8** — Telecommunications
 
-## Channel to developers
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/singtel/](https://apis.io/providers/singtel/).
 
-Aggregator-only. The routes to Singtel's network capabilities are Aduna and its platform partners (Vonage, Sinch, Infobip, Google Cloud), the Bridge Alliance API Exchange for regional coverage, identity vendors such as IPification, or a direct enterprise sales conversation.
+## How this profile is made
 
-## APIs
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-### SingVerify Number Verify API
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Singtel: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
-Network-based verification that the mobile number a user declares is the number of the SIM the request is actually coming from, used to replace or reinforce SMS OTP.
+## Open an issue
 
-- **Human URL:** [https://www.singtel.com/business/products-services/mobility/singverify/types-of-api](https://www.singtel.com/business/products-services/mobility/singverify/types-of-api)
-
-### SingVerify SIM Swap API
-
-Real-time signal indicating whether the SIM bound to a mobile number has been changed recently, to block account-takeover attempts that rely on intercepting SMS one-time passcodes.
-
-- **Human URL:** [https://www.singtel.com/business/products-services/mobility/singverify/types-of-api](https://www.singtel.com/business/products-services/mobility/singverify/types-of-api)
-
-### SingVerify Device Location API
-
-Verifies whether a mobile device is within an expected area or country at the time of a login or transaction, using network-derived location rather than handset GPS.
-
-- **Human URL:** [https://www.singtel.com/business/products-services/mobility/singverify/types-of-api](https://www.singtel.com/business/products-services/mobility/singverify/types-of-api)
-
-### SingVerify Device Roaming API
-
-Reports whether a subscriber's device is currently roaming outside Singapore, used as a risk signal in fraud and authentication decisions.
-
-- **Human URL:** [https://www.singtel.com/business/products-services/mobility/singverify](https://www.singtel.com/business/products-services/mobility/singverify)
-
-### SingVerify Scam Sniffer API
-
-Detects whether a user is on an active voice call at the moment they attempt a high-value transaction, to interdict authorised-push-payment and social-engineering fraud.
-
-- **Human URL:** [https://www.singtel.com/business/products-services/mobility/singverify/types-of-api](https://www.singtel.com/business/products-services/mobility/singverify/types-of-api)
-
-### Singtel CPaaS SMS API
-
-Application-to-person SMS sending and receiving for business applications.
-
-- **Human URL:** [https://www.singtel.com/business/products-services/mobility/mobility-solutions/singtel-cpaas/sms-api](https://www.singtel.com/business/products-services/mobility/mobility-solutions/singtel-cpaas/sms-api)
-
-### Singtel CPaaS Voice API
-
-Programmable voice / VoIP calling embedded into business applications.
-
-- **Human URL:** [https://www.singtel.com/business/products-services/mobility/mobility-solutions/singtel-cpaas/voice-api](https://www.singtel.com/business/products-services/mobility/mobility-solutions/singtel-cpaas/voice-api)
-
-None of the seven publish a base URL, an authentication scheme, an API reference or a machine-readable specification.
-
-## Links
-
-- [Singtel](https://www.singtel.com/)
-- [SingVerify](https://www.singtel.com/business/products-services/mobility/singverify)
-- [Singtel CPaaS](https://www.singtel.com/business/products-services/mobility/mobility-solutions/singtel-cpaas)
-- [Singtel Paragon](https://www.singtel.com/business/products-services/5g/paragon)
-- [Bridge Alliance API Exchange (partner login)](https://baex.bridgealliance.com/)
-- [Aduna](https://adunaglobal.com/)
-- [CAMARA Project](https://camaraproject.org/)
-- [LinkedIn](https://www.linkedin.com/company/singtel)
-- [News releases](https://www.singtel.com/about-us/media-centre/news-releases)
-
-## Maintainers
-
-- **Kin Lane** — kin@apievangelist.com
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/singtel/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
