@@ -99,6 +99,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.singtel.com/)
 - [Documentation](https://www.singtel.com/business/products-services/mobility/singverify)
+- [Sign up](https://www.singtel.com/personal/products-services/tv/eform/sign-up)
 - [Support](https://www.singtel.com/business/support)
 - [Blog](https://www.singtel.com/about-us/media-centre/news-releases)
 - [Security](https://vdp.singtel.com/)
@@ -107,16 +108,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 18.6** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 20.9** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 69.6 |
 | Contract quality | 0.0 |
 | Contract governance | 18.2 |
-| Operational transparency | 10.5 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 16.7 |
-| Access clarity | 21.1 |
+| Access clarity | 31.9 |
 
 **Agent readiness 0.0** — human-only
 
@@ -141,8 +142,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 23.8** — Telecommunications
+**Regulatory alignment 25.8** — Telecommunications
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/singtel/](https://apis.io/providers/singtel/).
 
