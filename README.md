@@ -99,6 +99,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.singtel.com/)
 - [Documentation](https://www.singtel.com/business/products-services/mobility/singverify)
+- [Pricing](https://www.singtel.com/business/products-services/mobility/plans)
 - [Sign up](https://www.singtel.com/personal/products-services/tv/eform/sign-up)
 - [Support](https://www.singtel.com/business/support)
 - [Blog](https://www.singtel.com/about-us/media-centre/news-releases)
